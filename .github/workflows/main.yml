@@ -1,4 +1,4 @@
-name: RDPAWDAWDAW
+name: RDP
 
 on:
   workflow_dispatch:
